@@ -1,1 +1,2 @@
 include: [".well-known"]
+exclude: ["mocks", "CNAME"]
