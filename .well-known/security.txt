@@ -1,0 +1,4 @@
+Contact: https://komito.net/support/
+Expires: 2027-12-06T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://komito.net/.well-known/security.txt
